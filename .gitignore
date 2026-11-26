@@ -1,0 +1,10 @@
+# Secrets: never commit
+.streamlit/secrets.toml
+.streamlit/gemini_key.txt
+.streamlit/*.json
+*service-account*.json
+.env
+
+__pycache__/
+output/
+.venv/
